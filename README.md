@@ -34,14 +34,30 @@ All settings are read from:
 Configuration discovery behaves exactly the same as `ruff`.
 
 
-## Installation and Usage
+## Installation (recommended)
+
+`iruff` is designed to be used via `uvx`.
+
+First, install `uv`:
+
+- Linux/macOS:
+    ```bash
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+    ````
+
+- Windows (PowerShell):
+    ```powershell
+    irm https://astral.sh/uv/install.ps1 | iex
+    ```
+
+
+Then run `iruff` directly:
 
 ```bash
 uvx iruff .
-uvx iruff src/
-uvx iruff file.py
 ```
 
+No virtual environment or global installation required.
 
 ## Scope
 
